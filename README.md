@@ -3,7 +3,7 @@
 > 基于 **2026 年 12 月 1 日** 实施的上海轨道交通新票价、自然月满 90 元 9 折、四档电子计次票（35 / 45 / 60 / 90 次）与 **120 分钟公交-地铁换乘立减 1 元** 规则打造的纯前端单文件交互测算工具。
 
 - **零依赖 · 完全离线可用**：单个 `index.html`（约 854 KB），内嵌上海 19 条常规地铁线路 415 站路网与三字重开源**思源宋体（SIL OFL 1.1）**子集，直接打开或部署到 GitHub Pages 即可使用。
-- **在线体验**：部署 GitHub Pages 后访问 `https://<你的用户名>.github.io/shanghai-metro-fare-calculator/`
+- **在线体验**：部署 GitHub Pages 后访问 `https://dreamliner-furina.github.io/shanghai-metro-fare-calculator/`
 
 ---
 
